@@ -15,4 +15,4 @@ This project will involve using two pieces of software: [Jupyter](https://jupyte
 
 ## Share your work with us
 
-1. Create a pull request to merge your work into this repository on a new branch named `<your-name>-gsoc-prereqs` so that we can review your submission.
+1. Create a pull request from your fork to merge your work into this repository on a new branch named `<your-name>-gsoc-prereqs` so that we can review your submission.
